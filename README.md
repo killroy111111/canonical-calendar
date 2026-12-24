@@ -1,6 +1,6 @@
 # Canonical calendar
 
-A calendar of the 364-day canonical year, counted from 1829 in six-year cycles. It shows the 24 priestly courses, the stations, the feasts and the moon, and runs from 1829 to 2187.
+A calendar of the 364-day canonical year, counted from 1829 in six-year cycles. It shows the 24 priestly courses, the stations, the feasts and the moon, and runs from May 1, 1799 to 2187. Underlined words open a short description, summarized from *The Blessings of the Fathers*.
 
 It is a plain web page with no build step and nothing to install.
 
@@ -25,6 +25,6 @@ If the hidden file `.nojekyll` does not upload, that is fine. The calendar works
 
 ## How it is counted
 
-The courses are counted in unbroken weeks from Friday, May 15, 1829, taken as the last day of Abijah's week. No record says John the Baptist came in his course's week, so this is a premise. The canonical year is counted from Wednesday, March 25, 1829, in years of 364 days with nothing added.
+The courses are counted in unbroken weeks from Friday, May 15, 1829, taken as the last day of Abijah's week. No record says John the Baptist came in his course's week, so this is a premise. The canonical year is counted from Wednesday, March 25, 1829, in years of 364 days with nothing added. Years before 1829 are the same count carried backward.
 
 To change either anchor, edit `Y0` (the opening of the year) or `A0` (the start of Abijah's week) near the top of the script in `index.html`.
