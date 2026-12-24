@@ -19,7 +19,7 @@ If the hidden file `.nojekyll` does not upload, that is fine. The calendar works
 | File | What it is |
 | --- | --- |
 | `index.html` | The whole calendar |
-| `manifest.webmanifest`, `icon-*.png` | Let it be added to a phone's Home Screen |
+| `manifest.webmanifest`, `icon.svg`, `icon-*.png` | Let it be added to a phone's Home Screen |
 | `sw.js` | Lets it open without a connection after the first visit |
 | `.nojekyll` | Tells GitHub to serve the files as they are |
 

@@ -1,7 +1,7 @@
 // Keeps a copy of the calendar so it opens without a connection.
 // Online visits always load the newest version first.
 const CACHE = 'canonical-calendar';
-const FILES = ['./', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
+const FILES = ['./', 'manifest.webmanifest', 'icon.svg', 'icon-512-maskable.png', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {

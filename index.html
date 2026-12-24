@@ -3,7 +3,8 @@
 <meta name="description" content="A calendar of the 364-day canonical year, counted from 1829 in six-year cycles and reaching back to 1799, with the 24 priestly courses, feasts and moons.">
 <meta name="theme-color" content="#0f424b">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon-192.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-180.png">
 <meta name="viewport" content="width=device-width">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
@@ -35,10 +36,11 @@ nav .w{display:grid;gap:8px}
 #pick form{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
 #pick label{display:grid;gap:3px;font-size:15px;flex:1 1 90px}
 #pick select,#pick input{min-height:44px;font-size:16px;border:0;border-radius:6px;background:var(--ink);color:#1d1a16;padding:0 8px;width:100%;color-scheme:light}
+#mk{width:44px;height:44px}
 </style>
 <nav aria-label="Calendar"><div class="w">
 <div class="r"><button class="b" id="prev" aria-label="Previous month">‹</button><button class="b" id="ttl" aria-expanded="false" aria-controls="pick"><b></b><span></span></button><button class="b" id="next" aria-label="Next month">›</button></div>
-<div class="r"><div class="seg" role="group" aria-label="Months shown"><button id="vc">Canonical</button><button id="vg">Civil</button></div><button class="b" id="now">Today</button></div>
+<div class="r"><svg id="mk" viewBox="46 46 420 420" role="img" aria-label="Two strands of twelve points, the twenty-four elders, around the center"><g stroke="#fff" stroke-opacity=".28" stroke-width="4.0"><path d="M256.0 60.0L256.0 126.0"/><path d="M354.0 86.3L321.0 143.4"/><path d="M425.7 158.0L368.6 191.0"/><path d="M452.0 256.0L386.0 256.0"/><path d="M425.7 354.0L368.6 321.0"/><path d="M354.0 425.7L321.0 368.6"/><path d="M256.0 452.0L256.0 386.0"/><path d="M158.0 425.7L191.0 368.6"/><path d="M86.3 354.0L143.4 321.0"/><path d="M60.0 256.0L126.0 256.0"/><path d="M86.3 158.0L143.4 191.0"/><path d="M158.0 86.3L191.0 143.4"/></g><path d="M158.0 86.3L143.4 191.0L60.0 256.0L143.4 321.0L158.0 425.7L256.0 386.0L354.0 425.7L368.6 321.0L452.0 256.0L368.6 191.0L354.0 86.3L256.0 126.0Z" fill="none" stroke="#6db9ff" stroke-width="9" stroke-linejoin="round"/><path d="M191.0 143.4L86.3 158.0L126.0 256.0L86.3 354.0L191.0 368.6L256.0 452.0L321.0 368.6L425.7 354.0L386.0 256.0L425.7 158.0L321.0 143.4L256.0 60.0Z" fill="none" stroke="#ff9466" stroke-width="9" stroke-linejoin="round"/><circle cx="158.0" cy="86.3" r="17" fill="#6db9ff"/><circle cx="143.4" cy="191.0" r="17" fill="#6db9ff"/><circle cx="60.0" cy="256.0" r="17" fill="#6db9ff"/><circle cx="143.4" cy="321.0" r="17" fill="#6db9ff"/><circle cx="158.0" cy="425.7" r="17" fill="#6db9ff"/><circle cx="256.0" cy="386.0" r="17" fill="#6db9ff"/><circle cx="354.0" cy="425.7" r="17" fill="#6db9ff"/><circle cx="368.6" cy="321.0" r="17" fill="#6db9ff"/><circle cx="452.0" cy="256.0" r="17" fill="#6db9ff"/><circle cx="368.6" cy="191.0" r="17" fill="#6db9ff"/><circle cx="354.0" cy="86.3" r="17" fill="#6db9ff"/><circle cx="256.0" cy="126.0" r="17" fill="#6db9ff"/><circle cx="191.0" cy="143.4" r="17" fill="#ff9466"/><circle cx="86.3" cy="158.0" r="17" fill="#ff9466"/><circle cx="126.0" cy="256.0" r="17" fill="#ff9466"/><circle cx="86.3" cy="354.0" r="17" fill="#ff9466"/><circle cx="191.0" cy="368.6" r="17" fill="#ff9466"/><circle cx="256.0" cy="452.0" r="17" fill="#ff9466"/><circle cx="321.0" cy="368.6" r="17" fill="#ff9466"/><circle cx="425.7" cy="354.0" r="17" fill="#ff9466"/><circle cx="386.0" cy="256.0" r="17" fill="#ff9466"/><circle cx="425.7" cy="158.0" r="17" fill="#ff9466"/><circle cx="321.0" cy="143.4" r="17" fill="#ff9466"/><circle cx="256.0" cy="60.0" r="17" fill="#ff9466"/><circle cx="256" cy="256" r="29.8" fill="#fff3d0"/></svg><div class="seg" role="group" aria-label="Months shown"><button id="vc">Canonical</button><button id="vg">Civil</button></div><button class="b" id="now">Today</button></div>
 <div id="pick" hidden>
 <form id="fc"><label>Cycle<select id="pc"></select></label><label>Year<select id="py"></select></label><label>Month<select id="pm"></select></label><button class="b">Go</button></form>
 <form id="fd"><label>Any date from May 1799<input type="date" id="pd" min="1799-05-01" max="2187-12-31"></label><button class="b">Go</button></form>
